@@ -216,3 +216,48 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# vasp outputs, some are proprietary
+# get rid of all of them just to be safe :)
+
+## vasp relaxation run
+ase-sort.dat
+CHG
+CONTCAR
+DOSCAR
+EIGENVAL
+IBZKPT
+INCAR
+KPOINTS
+OSZICAR
+OUTCAR
+PCDAT
+POSCAR
+POTCAR
+REPORT
+vasp.out
+vasprun.xml
+WAVECAR
+XDATCAR
+
+## vasp md run
+ase-sort.dat
+CHG
+CONTCAR
+DOSCAR
+EIGENVAL
+HILLSPOT
+IBZKPT
+ICONST
+INCAR
+KPOINTS
+OSZICAR
+OUTCAR
+PCDAT
+POSCAR
+POTCAR
+REPORT
+vasp.out
+vasprun.xml
+WAVECAR
+XDATCAR
