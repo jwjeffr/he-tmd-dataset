@@ -153,6 +153,7 @@ activemq-data/
 .venv
 env/
 venv/
+venv
 ENV/
 env.bak/
 venv.bak/
@@ -261,3 +262,16 @@ vasp.out
 vasprun.xml
 WAVECAR
 XDATCAR
+
+# slurm submission
+slurm-*.out
+
+# trash dir
+trash/
+
+# symbolic links and other unnecessary files in samples folder
+samples/*/*.py
+samples/*/*.slurm
+samples/*/venv
+samples/*/energy.txt
+samples/*/sample.xyz
